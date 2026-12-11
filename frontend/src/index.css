@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0f172a;
+  --color-royal: #2563eb;
+  --color-teal-brand: #0d9488;
+  --color-purple-brand: #7c3aed;
+  --color-emerald-brand: #16a34a;
+  --color-amber-brand: #f59e0b;
+  --color-error: #dc2626;
+  --color-canvas: #f1f5f9;
+  --color-ink: #152337;
+  --color-muted: #475569;
+  --color-line: #d8e2ef;
+  --font-display: "Aptos Display", "Segoe UI", system-ui, sans-serif;
+  --shadow-panel: 0 1px 2px #0f172a08, 0 12px 32px #164b8e0a;
+}
+
+@layer base {
+  body { @apply min-w-0 bg-canvas font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { @apply outline-2 outline-offset-3 outline-royal; }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .surface { @apply rounded-2xl border border-line bg-white p-5 shadow-panel sm:p-7; }
+  .button { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-center text-sm font-semibold transition-colors motion-reduce:transition-none disabled:cursor-not-allowed disabled:opacity-60; }
+  .button-primary { @apply bg-royal text-white hover:bg-blue-700; }
+  .button-secondary { @apply border border-slate-300 bg-white text-navy hover:border-blue-300 hover:bg-blue-50; }
+  .control { @apply min-h-12 w-full min-w-0 rounded-xl border border-slate-300 bg-white px-3 text-base font-normal text-navy transition-colors hover:border-slate-400 focus:border-royal; }
+  .page-heading { @apply text-3xl font-bold tracking-[-.035em] text-navy sm:text-4xl; }
+  .brand-gradient { background: radial-gradient(ellipse at 98% 0%, #1e4182 0%, transparent 62%), linear-gradient(120deg, #0f172a, #142e52); }
+  .skip-link { @apply sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-white focus:p-3; }
+  .auth-grid { @apply min-w-0 overflow-hidden rounded-3xl border border-line bg-white shadow-panel lg:grid lg:grid-cols-[.9fr_1.1fr]; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@media print {
+  body:has(.campus-qr-print) { background: white; }
+  body:has(.campus-qr-print) :is(aside, header, .skip-link),
+  body:has(.campus-qr-print) #main-content > :not(.campus-qr-print) { display: none; }
+  body:has(.campus-qr-print) #root > div { display: block; }
+  .campus-qr-print { border: none; box-shadow: none; break-inside: avoid; }
+}
