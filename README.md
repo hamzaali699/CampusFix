@@ -2,9 +2,38 @@
 
 ![React](https://img.shields.io/badge/React-UI-149ECA) ![Node.js](https://img.shields.io/badge/Node.js-Runtime-339933) ![Express](https://img.shields.io/badge/Express-API-404D59) ![MongoDB](https://img.shields.io/badge/MongoDB-Data-47A248) ![Vite](https://img.shields.io/badge/Vite-Build-646CFF) [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-CampusFix is a university software engineering project by **Hamza Ali and Ali Hassan**. It gives students one place to report campus issues, helps administrators assign maintenance work, and gives staff a record of progress through resolution. The objectives are to reduce fragmented reporting, identify campus locations accurately, and protect complaint records and photographs.
+CampusFix is a university software engineering project by **HA Innovations**. It gives students one place to report campus issues, helps administrators assign maintenance work, and gives staff a record of progress through resolution. The objectives are to reduce fragmented reporting, identify campus locations accurately, and protect complaint records and photographs.
 
 [Live CampusFix website](https://campus-fix-orpin-ten.vercel.app)
+
+## Application screenshots
+
+**Local demonstration with fictional data.**
+
+### Public homepage
+
+![CampusFix homepage with the campus illustration and sign-in options](docs/screenshots/campusfix-home.png)
+
+The public landing page introduces CampusFix and links to sign-in and student registration.
+
+### Student complaint submission
+
+![Student report form filled with a fictional lighting issue and campus location](docs/screenshots/student-complaint-form.png)
+
+The student selects an issue category and campus location before submitting a report.
+
+### Complaint tracking
+
+![Complaint timeline showing Pending and Assigned completed and In Progress current](docs/screenshots/complaint-tracking.png)
+
+The student can see who is assigned and follow the repair through its status history.
+
+### Administrator complaint assignment
+
+![Administrator assignment panel with the eligible maintenance staff selector](docs/screenshots/admin-complaint-assignment.png)
+
+The administrator can select eligible maintenance staff for a pending complaint.
+
 
 ## Modules and roles
 
@@ -90,6 +119,6 @@ The original project’s final automated regression passed **42/42 tests** (39 b
 
 The live application is deployed from a separate private repository. This portfolio snapshot is intentionally disconnected from that deployment. The portfolio candidate uses original artwork with provenance recorded in [Third-party notices](THIRD_PARTY_NOTICES.md). See [testing evidence](docs/TESTING.md) for verification scope.
 
-**Team:** Hamza Ali and Ali Hassan.
+**HA Innovations** is the project team. CampusFix was developed by [Hamza Ali](https://github.com/hamzaali699) and [Ali Hassan](https://github.com/alihassan313-star).
 
 **License:** [MIT](LICENSE). Third-party dependencies retain their applicable terms.
